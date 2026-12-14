@@ -30,13 +30,13 @@ The owner wants it kept as a project, pushed to GitHub and reachable by anyone a
 
 ## Acceptance criteria
 
-- [ ] `node --test` passes from the repository root.
-- [ ] No tracked file contains a personal path, email address or token.
-- [ ] The repository exists on GitHub and `main` is pushed.
-- [ ] The workflow run for the first push passes both jobs.
-- [ ] The live URL returns the page, all six scripts load, and the browser console has no errors.
-- [ ] The live page shows the default 7-iron result and the optimiser runs.
-- [ ] Tag `v1.0.0` points at the deployed commit.
+- [x] `node --test` passes from the repository root.
+- [x] No tracked file contains a personal path, email address or token.
+- [x] The repository exists on GitHub and `main` is pushed.
+- [x] The workflow run for the first push passes both jobs.
+- [x] The live URL returns the page, all six scripts load, and the browser console has no errors.
+- [x] The live page shows the default 7-iron result and the optimiser runs.
+- [x] Tag `v1.0.0` points at the deployed commit (set after this file was committed; see `spec/progress.md`).
 
 ## Verification plan
 
