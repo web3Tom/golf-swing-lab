@@ -1,0 +1,10 @@
+{
+  "name": "golf-swing-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D golf swing model and carry optimiser, served as a static site.",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080 --directory site"
+  }
+}
